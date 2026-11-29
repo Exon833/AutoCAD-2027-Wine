@@ -1,5 +1,6 @@
 # !!! NOT STABLE !!!
 ### I cannot resume development on this, as I had used up my free trial.
+### Revit version is what I plan on achieving next, so look out for that repository.
 
 # AutoCAD 2027 under Wine
 
