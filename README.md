@@ -1,3 +1,5 @@
+# !!! NOT STABLE !!!
+
 # AutoCAD 2027 under Wine
 
 Scripts that install Autodesk AutoCAD 2027 into a fresh Wine prefix and run it,
