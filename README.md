@@ -1,4 +1,5 @@
 # !!! NOT STABLE !!!
+### I cannot resume development on this, as I had used up my free trial.
 
 # AutoCAD 2027 under Wine
 
